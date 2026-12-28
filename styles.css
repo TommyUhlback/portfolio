@@ -671,3 +671,5 @@ a:hover .fa-instagram {
   color: rgb(150, 50, 150);
 }
 
+fieldset {
+  border: none;
